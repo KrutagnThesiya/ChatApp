@@ -1,0 +1,5 @@
+SYSTEM|1774946830235|Server|KrutagnThesiya has joined the chat!
+BROADCAST|1774946838238|KrutagnThesiya|hey hiii
+BROADCAST|1774946852345|KrutagnThesiya|what going on how it going
+BROADCAST|1774946859420|KrutagnThesiya|is everything alright
+SYSTEM|1774947547984|Server|KrutagnThesiya has left the chat.
